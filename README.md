@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Jim 👋
 
-<!--
-**jim4004/jim4004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 AI & Python Practitioner | Mapping Business Problems to Practical Machine Learning  
+📍 Los Angeles, California  
+💼 Building clear, end-to-end AI pipelines for real decisions
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm accelerating through a hands-on Python & AI class while connecting every technique to business outcomes. Previously collaborated with an AI team on CPG cereal pricing (multi-year data, holdout evaluation, short-term forecasting, and price setting against inventory). Now focused on supervised classification, unsupervised segmentation, and dimensionality reduction that produce actionable insights.
+
+- 📊 Strong in data cleaning, EDA, and unsupervised clustering (K-Means, hierarchical)
+- 🤖 Hands-on with classification pipelines, class imbalance (SMOTE), and evaluation metrics
+- 🔍 Dimensionality reduction from scratch (PCA) plus t-SNE and UMAP
+- 📈 Interested in time-series forecasting and production-style pricing models
+- 🚀 Prefer readable code, clear README documentation, and business-facing results
+
+---
+
+## 🛠 Tech Stack
+
+**Languages:**  
+Python | SQL (foundational)
+
+**Libraries & Frameworks:**  
+Pandas | NumPy | Scikit-learn | Jupyter | Matplotlib / Seaborn
+
+**Tools:**  
+Git | GitHub | VS Code | Jupyter Notebooks
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge)
+
+---
+
+## 📌 Featured Projects
+
+🔹 **[AI Class Portfolio](https://github.com/jim4004/AI_Portfolio)**  
+End-to-end notebooks and scripts covering:  
+- H1N1 vaccine uptake prediction (logistic regression + SMOTE, ROC-AUC 0.83)  
+- Ecommerce customer segmentation (K-Means, 4 actionable clusters)  
+- Travel review segmentation (hierarchical clustering on 24 attraction categories)
+
+🔹 **[Ames Housing — PCA, t-SNE & UMAP](https://github.com/jim4004/ames-housing-pca)**  
+Dimensionality reduction on 79 housing features: PCA implemented from scratch, 95% variance components, and neighbor visualizations. SalePrice used only for coloring.
+
+More projects coming as the class progresses (k-NN next).
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: *add your LinkedIn URL here*  
+X / Twitter: [jrDrums45](https://x.com/jrDrums45)  
+
+---
+
+⭐ Always learning. Always mapping real problems to practical AI solutions.
