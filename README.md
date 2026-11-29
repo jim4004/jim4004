@@ -53,7 +53,7 @@ More projects coming as the class progresses (k-NN next).
 
 ## 📫 Connect With Me
 
-LinkedIn: *add your LinkedIn URL here*  
+LinkedIn: [jimfurey](https://www.linkedin.com/in/jimfurey/)  
 X / Twitter: [jrDrums45](https://x.com/jrDrums45)  
 
 ---
