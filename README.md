@@ -41,7 +41,9 @@ Git | GitHub | VS Code | Jupyter Notebooks
 🔹 **[AI Class Portfolio](https://github.com/jim4004/AI_Portfolio)**  
 End-to-end notebooks and scripts covering:  
 - H1N1 vaccine uptake prediction (logistic regression + SMOTE, ROC-AUC 0.83)  
-- Ecommerce customer segmentation (K-Means, 4 actionable clusters)  
+- Ecommerce customer segmentation (K-Means, 4 actionable clusters)
+- Generate detailed descriptive captions for images using Florence-2 as a concept for a potential Law Enforcement project to identify Tattoos.
+- Cereal Pricing Analysis (Dominick's Scanner Data)
 - Travel review segmentation (hierarchical clustering on 24 attraction categories)
 
 🔹 **[Ames Housing — PCA, t-SNE & UMAP](https://github.com/jim4004/ames-housing-pca)**  
