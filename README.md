@@ -1,14 +1,14 @@
 # Hi, I'm Jim 👋
 
 🎯 AI & Python Practitioner | Mapping Business Problems to Practical Machine Learning  
-📍 Los Angeles, California  
+📍 Apple Valley, Minnesota  
 💼 Building clear, end-to-end AI pipelines for real decisions
 
 ---
 
 ## 🚀 About Me
 
-I'm accelerating through a hands-on Python & AI class while connecting every technique to business outcomes. Previously collaborated with an AI team on CPG cereal pricing (multi-year data, holdout evaluation, short-term forecasting, and price setting against inventory). Now focused on supervised classification, unsupervised segmentation, and dimensionality reduction that produce actionable insights.
+I'm accelerating through a hands-on Python & AI class while connecting every technique to business outcomes. Previously collaborated with an AI team on CPG cereal pricing (multi-year data, holdout evaluation, short-term forecasting, and price setting against inventory). Now focused on supervised classification, unsupervised segmentation, and dimensionality reduction that produce useful insights.
 
 - 📊 Strong in data cleaning, EDA, and unsupervised clustering (K-Means, hierarchical)
 - 🤖 Hands-on with classification pipelines, class imbalance (SMOTE), and evaluation metrics
